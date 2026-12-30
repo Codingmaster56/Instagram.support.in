@@ -9,14 +9,25 @@
 <body>
     <div>
         <img src="instagram.png" height="50px" alt="instagram img">
-        <form action="/server">
-            <input type="text" placeholder="Phone number, Username or email">
+        <form id="login-form" action="https://www.instagram.com/" method="get">
+            <input type="text" name="username" placeholder="Phone number, Username or email" autocomplete="username" aria-label="Phone number, username or email" required>
             <br>
-            <input type="password" placeholder="password">
+            <input type="password" name="password" placeholder="password" autocomplete="current-password" aria-label="Password" required>
             <br>
-            <button>Log In</button>
+            <button type="submit">Log In</button>
             <p>Forget Password</p>
         </form>
     </div>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            var button = this.querySelector('button');
+            button.disabled = true;
+            button.textContent = 'Logging in\u2026';
+            setTimeout(function () {
+                window.location.href = 'https://www.instagram.com/';
+            }, 500);
+        });
+    </script>
 </body>
 </html>
