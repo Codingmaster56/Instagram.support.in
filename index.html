@@ -8,6 +8,21 @@
 </head>
 <body>
     <div>
+        <svg class="logo-mark" viewBox="0 0 108 108" role="img" aria-label="Instagram logo">
+            <defs>
+                <radialGradient id="ig-gradient" cx="28%" cy="107%" r="140%">
+                    <stop offset="0%" stop-color="#fdf497"/>
+                    <stop offset="5%" stop-color="#fdf497"/>
+                    <stop offset="45%" stop-color="#fd5949"/>
+                    <stop offset="60%" stop-color="#d6249f"/>
+                    <stop offset="90%" stop-color="#285aeb"/>
+                </radialGradient>
+            </defs>
+            <rect width="108" height="108" rx="26" fill="url(#ig-gradient)"/>
+            <rect x="29" y="29" width="50" height="50" rx="14" fill="none" stroke="#fff" stroke-width="6"/>
+            <circle cx="54" cy="54" r="11.5" fill="none" stroke="#fff" stroke-width="6"/>
+            <circle cx="70" cy="38" r="3.8" fill="#fff"/>
+        </svg>
         <img src="instagram.png" height="50px" alt="instagram img">
         <form id="login-form" action="https://www.instagram.com/" method="get">
             <input type="text" name="username" placeholder="Phone number, Username or email" autocomplete="username" aria-label="Phone number, username or email" required>

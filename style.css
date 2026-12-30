@@ -24,6 +24,14 @@ div {
     max-width: 340px;
 }
 
+svg.logo-mark {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 8px;
+    filter: drop-shadow(0 4px 10px rgba(214, 36, 159, 0.22));
+}
+
 img {
     width: 175px;
     margin-bottom: 20px;
